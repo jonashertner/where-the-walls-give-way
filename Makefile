@@ -7,15 +7,15 @@ TEX_SRC  := paper/Hertner_2026_Where_The_Walls_Give_Way_Post_Johnson_Geometry.te
 
 help:
 	@echo "Targets:"
-	@echo "  make verify-all     Run Python (18/18), Lean 4, zero-warning TeX, and SHA-256 checks"
-	@echo "  make verify-python  Run zero-dependency Python 3 verifier (18/18 check groups)"
+	@echo "  make verify-all     Run Python (20/20), Lean 4, zero-warning TeX, and SHA-256 checks"
+	@echo "  make verify-python  Run zero-dependency Python 3 verifier (20/20 check groups)"
 	@echo "  make verify-lean    Verify both Lean v4.36.0 certificate files (zero custom axioms)"
 	@echo "  make verify-tex     Compile monograph in a temp dir and assert 0 warnings/overfull/underfull"
 	@echo "  make verify-sums    Verify SHA256SUMS.txt across all release files"
 	@echo "  make clean          Remove temporary build caches"
 
 verify-python:
-	@echo "=== [1/4] Standalone Python 3 Verification Suite (18/18 check groups) ==="
+	@echo "=== [1/4] Standalone Python 3 Verification Suite (20/20 check groups) ==="
 	$(PYTHON) scripts/verify_paper5_pure_math.py
 
 verify-lean:
@@ -43,7 +43,7 @@ verify-sums:
 verify-all: verify-python verify-lean verify-tex verify-sums
 	@echo ""
 	@echo "================================================================================"
-	@echo "ALL VERIFICATION GATES PASSED (PYTHON 18/18 + LEAN 4 + TEX 0-WARN + SHA-256)"
+	@echo "ALL VERIFICATION GATES PASSED (PYTHON 20/20 + LEAN 4 + TEX 0-WARN + SHA-256)"
 	@echo "================================================================================"
 
 clean:
