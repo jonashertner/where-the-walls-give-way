@@ -1,0 +1,23 @@
+# TeX build intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Lean build artifacts
+.lake/
+*.olean
+*.ilean
+
+# OS clutter
+.DS_Store
+Thumbs.db
